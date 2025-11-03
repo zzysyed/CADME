@@ -1,0 +1,10 @@
+{
+  "Benign": {
+    "short": "The lesion appears benign and non-cancerous.",
+    "long": "Benign breast lesions are non-cancerous and often arise from fibrocystic changes or simple cysts. Regular self-examination and routine mammography are recommended to ensure continued breast health."
+  },
+  "Malignant": {
+    "short": "The lesion appears malignant and potentially cancerous.",
+    "long": "Malignant lesions indicate the presence of abnormal cell growth that may invade surrounding tissue. Immediate medical consultation, biopsy confirmation, and treatment planning with an oncologist are strongly advised."
+  }
+}
